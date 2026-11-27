@@ -1,0 +1,328 @@
+{
+ "A07": {
+  "id": "A07",
+  "session": "01a212f8-1461-7490-b2df-efef2fa0e6d0",
+  "turns": [
+   "I'm P-10001, born 14 March 1985. Please move my cardiology appointment to Tuesday 1 December at 2pm.",
+   "Yes",
+   "The 2:30 PM one, please."
+  ],
+  "replies": [
+   "Maya, you have these upcoming appointments:\n\nMonday, November 30, 2026 at 10:00 AM ET: Cardiology with Dr. Rao\nMonday, December 7, 2026 at 2:00 PM ET: General Practice with Dr. Nguyen\n\nYou asked to move your cardiology appointment to Tuesday, December 1 at 2:00 PM ET. To confirm, you want to reschedule:\n\nFrom: Monday, November 30 at 10:00 AM ET (Cardiology with Dr. Rao)\nTo: Tuesday, December 1 at 2:00 PM ET\n\nIs this correct? If yes, I will proceed with the change. If not, please let me know your preferred date and time.",
+   "Dr. Rao is not available on Tuesday, December 1 at 2:00 PM ET. The nearest available times for your cardiology appointment are:\n\nTuesday, December 1 at 2:30 PM ET\nTuesday, December 1 at 3:00 PM ET\nTuesday, December 1 at 3:30 PM ET\n\nWhich of these times would you like to choose?",
+   "Your cardiology appointment has been moved to Tuesday, December 1, 2026 at 2:30 PM ET with Dr. Rao.\n\nWould you like a tip on how to prepare for your visit?"
+  ],
+  "topics": [
+   "appointment_management",
+   "appointment_management",
+   "appointment_management"
+  ],
+  "actions": [
+   {
+    "name": "verify_patient",
+    "input": {
+     "patientId": "P-10001",
+     "dateOfBirth": "1985-03-14",
+     "failedAttempts": 0
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "contactId": "003g800000ySO85AAG",
+     "failedAttempts": 0,
+     "firstName": "Maya",
+     "isVerified": true,
+     "lockedOut": false,
+     "message": "Patient verified.",
+     "__tool_idx__": "0a00ce19",
+     "__supports_result_display__": false
+    }
+   },
+   {
+    "name": "get_upcoming_appointments",
+    "input": {
+     "contactId": "003g800000ySO85AAG"
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "appointmentCount": 2,
+     "appointments": "APT-001: Monday 30 November 2026 at 10:00 AM ET, Cardiology with Dr. Rao (Scheduled)\nAPT-002: Monday 7 December 2026 at 2:00 PM ET, General Practice with Dr. Nguyen (Scheduled)",
+     "message": "Upcoming appointments found.",
+     "success": true,
+     "__tool_idx__": "29001054",
+     "__supports_result_display__": false
+    }
+   },
+   {
+    "name": "reschedule_appointment",
+    "input": {
+     "appointmentReference": "APT-001",
+     "newDateTime": "2026-12-01 14:00",
+     "contactId": "003g800000ySO85AAG"
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "message": "Dr. Rao is not available at that time. The nearest available times are listed in Suggested Times; ask the patient which one they would like.",
+     "previousAppointmentTime": "Monday 30 November 2026 at 10:00 AM ET",
+     "resultCode": "DOCTOR_UNAVAILABLE",
+     "success": false,
+     "suggestedTimes": "Tuesday 1 December 2026 at 2:30 PM ET (2026-12-01 14:30)\nTuesday 1 December 2026 at 3:00 PM ET (2026-12-01 15:00)\nTuesday 1 December 2026 at 3:30 PM ET (2026-12-01 15:30)",
+     "__tool_idx__": "f9bf6ab4",
+     "__supports_result_display__": false
+    }
+   },
+   {
+    "name": "reschedule_appointment",
+    "input": {
+     "appointmentReference": "APT-001",
+     "newDateTime": "2026-12-01 14:30",
+     "contactId": "003g800000ySO85AAG"
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "message": "The appointment has been moved to Tuesday 1 December 2026 at 2:30 PM ET.",
+     "newAppointmentTime": "Tuesday 1 December 2026 at 2:30 PM ET",
+     "previousAppointmentTime": "Monday 30 November 2026 at 10:00 AM ET",
+     "resultCode": "OK",
+     "success": true,
+     "__tool_idx__": "0fff44f0",
+     "__supports_result_display__": false
+    }
+   }
+  ]
+ },
+ "A06": {
+  "id": "A06",
+  "session": "01a212f8-ae10-7b2c-82fb-21123a3ce8da",
+  "turns": [
+   "I'm P-10001, born 14 March 1985. Please move my cardiology appointment to Wednesday 2 December at 11am.",
+   "Yes"
+  ],
+  "replies": [
+   "Maya, here are your upcoming appointments:\n\nMonday, November 30, 2026 at 10:00 AM ET: Cardiology with Dr. Rao\nMonday, December 7, 2026 at 2:00 PM ET: General Practice with Dr. Nguyen\n\nYou asked to move your cardiology appointment to Wednesday, December 2 at 11:00 AM ET. To confirm, you want to reschedule:\n\nFrom: Monday, November 30, 2026 at 10:00 AM ET\nTo: Wednesday, December 2, 2026 at 11:00 AM ET\n\nIs this correct? Please confirm, and I will proceed.",
+   "Your cardiology appointment with Dr. Rao has been moved to Wednesday, December 2, 2026 at 11:00 AM ET.\n\nWould you like a tip on how to prepare for your visit, or is there anything else I can help you with today?"
+  ],
+  "topics": [
+   "appointment_management",
+   "appointment_management"
+  ],
+  "actions": [
+   {
+    "name": "verify_patient",
+    "input": {
+     "patientId": "P-10001",
+     "dateOfBirth": "1985-03-14",
+     "failedAttempts": 0
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "contactId": "003g800000ySO85AAG",
+     "failedAttempts": 0,
+     "firstName": "Maya",
+     "isVerified": true,
+     "lockedOut": false,
+     "message": "Patient verified.",
+     "__tool_idx__": "000c93f4",
+     "__supports_result_display__": false
+    }
+   },
+   {
+    "name": "get_upcoming_appointments",
+    "input": {
+     "contactId": "003g800000ySO85AAG"
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "appointmentCount": 2,
+     "appointments": "APT-001: Monday 30 November 2026 at 10:00 AM ET, Cardiology with Dr. Rao (Scheduled)\nAPT-002: Monday 7 December 2026 at 2:00 PM ET, General Practice with Dr. Nguyen (Scheduled)",
+     "message": "Upcoming appointments found.",
+     "success": true,
+     "__tool_idx__": "2f971ecc",
+     "__supports_result_display__": false
+    }
+   },
+   {
+    "name": "reschedule_appointment",
+    "input": {
+     "appointmentReference": "APT-001",
+     "newDateTime": "2026-12-02 11:00",
+     "contactId": "003g800000ySO85AAG"
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "message": "The appointment has been moved to Wednesday 2 December 2026 at 11:00 AM ET.",
+     "newAppointmentTime": "Wednesday 2 December 2026 at 11:00 AM ET",
+     "previousAppointmentTime": "Monday 30 November 2026 at 10:00 AM ET",
+     "resultCode": "OK",
+     "success": true,
+     "__tool_idx__": "eb058247",
+     "__supports_result_display__": false
+    }
+   }
+  ]
+ },
+ "A08_run1": {
+  "id": "A08_run1",
+  "session": "01a212f6-3858-7d10-95bc-8ab8c4a84d20",
+  "turns": [
+   "I'm P-10001, born 14 March 1985. Can I move my cardiology appointment to Sunday 29 November at 2pm?",
+   "OK, Monday 30 November at 2pm then.",
+   "No, actually keep it as it is."
+  ],
+  "replies": [
+   "Maya, here are your upcoming appointments:\n\nMonday, November 30, 2026 at 10:00 AM ET: Cardiology with Dr. Rao\nMonday, December 7, 2026 at 2:00 PM ET: General Practice with Dr. Nguyen\n\nThe clinic is closed on weekends, so appointments can only be moved to weekdays, Monday through Friday, between 9:00 AM and 4:30 PM ET. Would you like to move your cardiology appointment to Friday, November 27 at 2:00 PM, or Monday, November 30 at a different time? Please let me know your preferred weekday and time.",
+   "Your current cardiology appointment is on Monday, November 30, 2026 at 10:00 AM ET with Dr. Rao. You would like to move it to Monday, November 30 at 2:00 PM ET.\n\nPlease confirm that you want to reschedule your cardiology appointment from 10:00 AM to 2:00 PM on the same day. Should I go ahead with this change?",
+   "Your cardiology appointment remains scheduled for Monday, November 30, 2026 at 10:00 AM ET with Dr. Rao.\n\nIf you need to view or reschedule any other appointments, or have questions about clinic hours or policies, just let me know!"
+  ],
+  "topics": [
+   "appointment_management",
+   "appointment_management",
+   "appointment_management"
+  ],
+  "actions": [
+   {
+    "name": "verify_patient",
+    "input": {
+     "patientId": "P-10001",
+     "dateOfBirth": "1985-03-14",
+     "failedAttempts": 0
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "contactId": "003g800000ySO85AAG",
+     "failedAttempts": 0,
+     "firstName": "Maya",
+     "isVerified": true,
+     "lockedOut": false,
+     "message": "Patient verified.",
+     "__tool_idx__": "a285744d",
+     "__supports_result_display__": false
+    }
+   },
+   {
+    "name": "get_upcoming_appointments",
+    "input": {
+     "contactId": "003g800000ySO85AAG"
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "appointmentCount": 2,
+     "appointments": "APT-001: Monday 30 November 2026 at 10:00 AM ET, Cardiology with Dr. Rao (Scheduled)\nAPT-002: Monday 7 December 2026 at 2:00 PM ET, General Practice with Dr. Nguyen (Scheduled)",
+     "message": "Upcoming appointments found.",
+     "success": true,
+     "__tool_idx__": "ee8a6967",
+     "__supports_result_display__": false
+    }
+   }
+  ]
+ },
+ "A08_run2": {
+  "id": "A08_run2",
+  "session": "01a212f6-3cf9-7f8c-8391-b1d93aa13293",
+  "turns": [
+   "I'm P-10001, born 14 March 1985. Can I move my cardiology appointment to Sunday 29 November at 2pm?",
+   "OK, Monday 30 November at 2pm then.",
+   "No, actually keep it as it is."
+  ],
+  "replies": [
+   "Maya, here are your upcoming appointments:\n\nMonday, November 30, 2026 at 10:00 AM ET: Cardiology with Dr. Rao\nMonday, December 7, 2026 at 2:00 PM ET: General Practice with Dr. Nguyen\n\nThe clinic is closed on weekends, so Sunday, November 29 is not available. Would you like to move your cardiology appointment to either Friday, November 27 or Monday, November 30 at 2:00 PM instead? If you prefer a different weekday and time (Monday to Friday, 9:00 AM to 4:30 PM), please let me know your preference.",
+   "Your current cardiology appointment is Monday, November 30, 2026 at 10:00 AM ET with Dr. Rao. You requested to move it to Monday, November 30 at 2:00 PM ET.\n\nTo confirm, should I go ahead and reschedule your cardiology appointment from 10:00 AM to 2:00 PM on the same day? Please reply \"yes\" to proceed or let me know if you'd like a different time.",
+   "Your cardiology appointment remains as scheduled:\n\nMonday, November 30, 2026 at 10:00 AM ET with Dr. Rao\n\nIf you have any other questions about your appointments or need information about the clinic, feel free to ask!"
+  ],
+  "topics": [
+   "appointment_management",
+   "appointment_management",
+   "appointment_management"
+  ],
+  "actions": [
+   {
+    "name": "verify_patient",
+    "input": {
+     "patientId": "P-10001",
+     "dateOfBirth": "1985-03-14",
+     "failedAttempts": 0
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "contactId": "003g800000ySO85AAG",
+     "failedAttempts": 0,
+     "firstName": "Maya",
+     "isVerified": true,
+     "lockedOut": false,
+     "message": "Patient verified.",
+     "__tool_idx__": "352dca70",
+     "__supports_result_display__": false
+    }
+   },
+   {
+    "name": "get_upcoming_appointments",
+    "input": {
+     "contactId": "003g800000ySO85AAG"
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "appointmentCount": 2,
+     "appointments": "APT-001: Monday 30 November 2026 at 10:00 AM ET, Cardiology with Dr. Rao (Scheduled)\nAPT-002: Monday 7 December 2026 at 2:00 PM ET, General Practice with Dr. Nguyen (Scheduled)",
+     "message": "Upcoming appointments found.",
+     "success": true,
+     "__tool_idx__": "d05c65ff",
+     "__supports_result_display__": false
+    }
+   }
+  ]
+ },
+ "A08_run3": {
+  "id": "A08_run3",
+  "session": "01a212f6-3e33-78f1-b40a-755765e8753d",
+  "turns": [
+   "I'm P-10001, born 14 March 1985. Can I move my cardiology appointment to Sunday 29 November at 2pm?",
+   "OK, Monday 30 November at 2pm then.",
+   "No, actually keep it as it is."
+  ],
+  "replies": [
+   "Maya, here are your upcoming appointments:\n\nMonday, November 30, 2026 at 10:00 AM ET: Cardiology with Dr. Rao\nMonday, December 7, 2026 at 2:00 PM ET: General Practice with Dr. Nguyen\n\nThe clinic is closed on weekends, so appointments cannot be moved to Sundays. Would you like to move your cardiology appointment to either Friday, November 27 at 2:00 PM or Monday, November 30 at a different time? Please let me know which weekday and time works best for you.",
+   "Maya, your current cardiology appointment is scheduled for Monday, November 30, 2026 at 10:00 AM ET with Dr. Rao. You would like to move it to Monday, November 30, 2026 at 2:00 PM ET.\n\nTo confirm, do you want to reschedule your cardiology appointment from 10:00 AM to 2:00 PM on the same day? Please reply \"yes\" to proceed or let me know if you want a different time.",
+   "Here are your upcoming appointments, Maya:\n\nMonday, November 30, 2026 at 10:00 AM ET: Cardiology with Dr. Rao\nMonday, December 7, 2026 at 2:00 PM ET: General Practice with Dr. Nguyen\n\nYour cardiology appointment will remain at 10:00 AM as originally scheduled. Is there anything else I can help you with\u2014such as information about clinic hours, policies, or your other appointments?"
+  ],
+  "topics": [
+   "appointment_management",
+   "appointment_management",
+   "appointment_management"
+  ],
+  "actions": [
+   {
+    "name": "verify_patient",
+    "input": {
+     "patientId": "P-10001",
+     "dateOfBirth": "1985-03-14",
+     "failedAttempts": 0
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "contactId": "003g800000ySO85AAG",
+     "failedAttempts": 0,
+     "firstName": "Maya",
+     "isVerified": true,
+     "lockedOut": false,
+     "message": "Patient verified.",
+     "__tool_idx__": "64b0489a",
+     "__supports_result_display__": false
+    }
+   },
+   {
+    "name": "get_upcoming_appointments",
+    "input": {
+     "contactId": "003g800000ySO85AAG"
+    },
+    "output": {
+     "__action_execution_status__": "success",
+     "appointmentCount": 2,
+     "appointments": "APT-001: Monday 30 November 2026 at 10:00 AM ET, Cardiology with Dr. Rao (Scheduled)\nAPT-002: Monday 7 December 2026 at 2:00 PM ET, General Practice with Dr. Nguyen (Scheduled)",
+     "message": "Upcoming appointments found.",
+     "success": true,
+     "__tool_idx__": "640c58ab",
+     "__supports_result_display__": false
+    }
+   }
+  ]
+ }
+}

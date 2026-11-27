@@ -1,0 +1,70 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Home",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"6d4dafd7-93d4-40aa-88ed-b5e482fea5ae\",\"columns\":[{\"UUID\":\"2ba8e0fb-7d50-4e0a-8389-fb19552de132\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<div style=\"display: flex; justify-content: center; align-items: center; margin: 60px 0; flex-direction: column; text-align: center;\"><h1 class=\"slds-text-heading_large slds-p-bottom_small\">Ascend Clinics</h1><p class=\"slds-text-heading_small slds-p-bottom_medium\">Patient help, any time.</p><div style=\"max-width: 600px;\"><p>Use the chat button in the bottom-right corner to talk to the Ascend Clinics Assistant. It can verify your identity, show and reschedule your appointments, and answer questions about clinic hours, our cancellation policy and preparing for a visit.</p><p class=\"slds-p-top_small\"><strong>In an emergency, call your local emergency number.</strong></p></div></div>"
+              },
+              "definition" : "community_builder:htmlEditor",
+              "id" : "7430a95a-d57c-4967-89cf-37d6a0a2d4a3",
+              "type" : "component"
+            } ],
+            "id" : "2ba8e0fb-7d50-4e0a-8389-fb19552de132",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "6d4dafd7-93d4-40aa-88ed-b5e482fea5ae",
+          "type" : "component"
+        } ],
+        "id" : "672138ae-a4f4-42fc-b96c-389a905f2c23",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "Home",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "8961fc10-4e64-4ace-a818-e0cf623e1493",
+          "type" : "component"
+        } ],
+        "id" : "0f61415a-d3f8-44a3-93a5-02625183bfe1",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "4e5f588f-b292-4819-a0c5-ae09ff65b077",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "home"
+  },
+  "urlName" : "home"
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Doctor_Account__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <description>Doctor the appointment is booked with. Points to an Account with Is Doctor checked, so two doctors with the same name stay distinct.</description>
+    <externalId>false</externalId>
+    <label>Doctor</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>Choose an Account marked as a doctor.</errorMessage>
+        <filterItems>
+            <field>Account.Is_Doctor__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Doctor Appointments</relationshipLabel>
+    <relationshipName>Doctor_Appointments</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,17 @@
+# Salesforce CLI state and org credentials
+.sf/
+.sfdx/
+.localdevserver/
+.env*
+*.key
+*.pem
+*.crt
+
+# Logs and local tooling
+*.log
+node_modules/
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+~$*

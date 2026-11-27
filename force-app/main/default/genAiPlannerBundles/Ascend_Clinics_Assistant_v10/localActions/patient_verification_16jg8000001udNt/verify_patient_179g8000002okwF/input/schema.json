@@ -1,0 +1,28 @@
+{
+  "required" : [ "patientId", "dateOfBirth" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "dateOfBirth" : {
+      "title" : "Date of Birth",
+      "description" : "The date of birth the user provided, converted to YYYY-MM-DD.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "failedAttempts" : {
+      "title" : "Failed Attempts So Far",
+      "description" : "How many verification attempts have already failed in this conversation.",
+      "lightning:type" : "lightning__integerType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "patientId" : {
+      "title" : "Patient ID",
+      "description" : "The patient ID exactly as the user typed it, for example P-10001.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

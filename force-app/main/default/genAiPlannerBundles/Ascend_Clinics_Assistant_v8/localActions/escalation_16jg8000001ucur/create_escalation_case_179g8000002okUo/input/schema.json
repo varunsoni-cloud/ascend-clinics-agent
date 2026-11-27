@@ -1,0 +1,28 @@
+{
+  "required" : [ "reason", "summary" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "contactId" : {
+      "title" : "Verified Contact ID",
+      "description" : "Record ID of the verified patient, or blank if not verified.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "reason" : {
+      "title" : "Reason",
+      "description" : "One of: Emergency, Clinical Question, Out of Scope, Front Desk Change, Verification Failed, User Request, Other.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "summary" : {
+      "title" : "Summary",
+      "description" : "Two or three sentences: what the patient wanted, what has been done, and whether they are verified. Never include the date of birth or patient ID.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

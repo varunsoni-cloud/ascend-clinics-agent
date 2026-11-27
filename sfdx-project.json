@@ -1,0 +1,6 @@
+{
+  "packageDirectories": [{ "path": "force-app", "default": true }],
+  "name": "ascend-clinics-agent",
+  "namespace": "",
+  "sourceApiVersion": "65.0"
+}

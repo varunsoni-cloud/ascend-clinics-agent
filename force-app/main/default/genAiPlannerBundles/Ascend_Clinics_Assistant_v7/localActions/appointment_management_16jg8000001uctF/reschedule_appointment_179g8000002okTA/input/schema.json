@@ -1,0 +1,28 @@
+{
+  "required" : [ "contactId", "appointmentReference", "newDateTime" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "appointmentReference" : {
+      "title" : "Appointment Reference",
+      "description" : "Reference of the appointment to move, exactly as returned by Get Upcoming Appointments, for example APT-001.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "contactId" : {
+      "title" : "Verified Contact ID",
+      "description" : "Record ID of the verified patient.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "newDateTime" : {
+      "title" : "New Date and Time",
+      "description" : "The new slot in clinic local time (US Eastern), formatted YYYY-MM-DD HH:MM with a 24-hour clock, for example 2026-12-01 14:30.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}
